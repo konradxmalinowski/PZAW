@@ -1,8 +1,8 @@
-# INF.04 — Node.js, JavaScript, serwery i backend
+# INF.04 - Node.js, JavaScript, serwery i backend
 
-**Zestaw 34 pytań jednokrotnego wyboru (A–D)**
+**Zestaw 34 pytań jednokrotnego wyboru (A-D)**
 
-## Część I — Pytania z internetowych baz INF.04 (parafrazy)
+## Część I - Pytania z internetowych baz INF.04 (parafrazy)
 
 **1. Do czego służy środowisko Node.js?**
 
@@ -92,7 +92,7 @@ D. Apache HTTP Server
 
 A. Wyłącznie liczby całkowite w kolejności rosnącej.  
 B. Tylko znaki ASCII.  
-C. Pary klucz–wartość.  
+C. Pary klucz-wartość.  
 D. Wyłącznie adresy IP.
 
 **14. Który z wymienionych frameworków jest przeznaczony do tworzenia aplikacji internetowych w Pythonie?**
@@ -102,7 +102,7 @@ B. Express
 C. Spring Boot  
 D. Angular
 
-## Część II — Autorskie pytania treningowe
+## Część II - Autorskie pytania treningowe
 
 **15. Do czego służy npm w projektach Node.js?**
 
